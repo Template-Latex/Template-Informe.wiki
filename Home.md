@@ -1,0 +1,1 @@
+Bienvenido a la wiki sobre el template para hacer informes en LaTeX
