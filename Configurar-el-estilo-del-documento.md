@@ -4,10 +4,17 @@ Se pueden modificar los márgenes de los títulos de tablas y figuras _(caption)
 + **\defaultinterlind**: Tamaño del interlineado.
 + **\defaultimagefolder**: Directorio de las imágenes, sólo utilizado por las funciones que insertan figuras.
 + **\tipofuentetitulo**: Tamaño por defecto de los títulos.
-+ **\tipofuentetitulo**: Tamaño por defecto de los títulos.
 + **\tipofuentesubtitulo**: Tamaño por defecto de los subtítulos.
++ **\tipofuentesubsubtitulo**: Tamaño por defecto de los sub-subtítulos.
 + **\tipofuentetituloi**: Tamaño por defecto de los títulos en el índice.
 + **\tipofuentesubtituloi**: Tamaño por defecto de los subtítulos en el índice.
++ **\tipofuentesubsubtituloi**: Tamaño por defecto de los sub-subtítulos en el índice.
++ **\etipofuentetitulo**: Estilo por defecto de los títulos.
++ **\etipofuentesubtitulo**: Estilo por defecto de los subtítulos.
++ **\etipofuentesubsubtitulo**: Estilo por defecto de los sub-subtítulos.
++ **\etipofuentetituloi**: Estilo por defecto de los títulos en el índice.
++ **\etipofuentesubtituloi**: Estilo por defecto de los subtítulos en el índice.
++ **\etipofuentesubsubtituloi**: Estilo por defecto de los sub-subtítulos en el índice.
 + **\tiporeferencias**: Tipo de referencias, por defecto se usa la norma APA.
 + **\nomblttablas**: Nombre de la lista de tablas.
 + **\nombltfiguras**: Nombre de la lista de figuras.
@@ -23,3 +30,4 @@ Se pueden modificar los márgenes de los títulos de tablas y figuras _(caption)
 + **\defaultmarginfloatimages**: Margen superior de las figuras flotantes en pt.
 + **\defaultmargintopimages**: Margen superior de las figuras en centímetros.
 + **\defaultmarginbottomimages**: Margen inferior de las figuras en centímetros.
++ **\nombrepaginaportada**: Nombre de la primera página (portada).
