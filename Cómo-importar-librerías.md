@@ -23,12 +23,13 @@ En las librerías independientes se cargan las librerías que, como bien dice su
 + **lipsum**: Permite crear textos dummy.
 + **longtable**: Permite utilizar tablas en varias hojas.
 + **listings**: Permite añadir código fuente.
++ **sectsty**: Cambia el estilo de los títulos.
 + **setspace**: Cambia el espacio entre líneas.
 + **subfig**: Permite agrupar imágenes.
 + **tikz**: Permite dibujar.
-+ **titlesec**: Cambia el estilo de los títulos.
 + **ulem**: Permite cachar, subrayar, etc.
 + **url**: Permite añadir enlaces.
++ **wasysym**: Contiene caracteres misceláneos.
 + **wrapfig**: Permite comprimir imágenes.
 
 Para añadir nuevas librerías basta añadir la importación en cualquier parte del header del documento, pero es recomendable agregarla en el bloque de % LIBRERÍAS DEPENDIENTES para evitar posibles problemas a la hora de compilar.
