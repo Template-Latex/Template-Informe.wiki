@@ -1,5 +1,4 @@
 Se pueden modificar los márgenes de los títulos de tablas y figuras _(caption)_, el tamaño de los títulos de las secciones, etc. Estas se encuentran en el bloque de *%CONFIGURACIONES*, entre las cuales se encuentran:
-+ **\defaultfontsize**: Tamaño de la fuente por defecto en pt.
 + **\defaultnewlinesize**: Tamaño del salto de línea en pt.
 + **\defaultinterlind**: Tamaño del interlineado.
 + **\defaultimagefolder**: Directorio de las imágenes, sólo utilizado por las funciones que insertan figuras.
@@ -21,6 +20,7 @@ Se pueden modificar los márgenes de los títulos de tablas y figuras _(caption)
 + **\nombltcontend**: Nombre del índice de contenidos.
 + **\nombltwtablas**: Nombre de las tablas.
 + **\nombltwfigura**: Nombre de las figuras.
++ **\indexdepth**: Profundidad del índice.
 + **\defaultcaptionmargin**: Márgenes de las leyendas por defecto.
 + **\defaultpagemarginleft**: Margen izquierdo de las páginas en centímetros.
 + **\defaultpagemarginright**: Margen derecho de las páginas en centímetros.
