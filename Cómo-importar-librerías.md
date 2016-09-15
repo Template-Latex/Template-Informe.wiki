@@ -4,19 +4,22 @@ En las librerías independientes se cargan las librerías que, como bien dice su
 + **amsmath**: Fórmulas matemáticas.
 + **amssymb**: Símbolos matemáticos.
 + **amsthm**: Teoremas matemáticos.
++ **babel**: Soporte para idiomas.
++ **booktabs**: Permite manejar elementos visuales en tablas.
 + **cancel**: Cancelar términos en fórmulas.
 + **caption**: Leyendas (o títulos de objetos).
 + **chngcntr**: Agrega números de secciones a las leyendas *[dependiente]*.
 + **color**: Colores.
-+ **easylist**: Listas.
-+ **enumitem**: Enumeraciones avanzadas.
++ **datetime**: Fechas.
++ **enumerate**: Permite enumerar ítemes.
++ **epstopdf**: Convierte archivos .eps a pdf *[dependiente]*.
 + **fancyhdr**: Encabezados y pié de páginas.
 + **footmisc**: Elimina la barra vertical de las notas al pié de página.
 + **float**: Administrador de posiciones de objetos.
 + **geometry**: Dimensiones y geometría del documento.
 + **gensymb**: Simbología común.
 + **graphicx**: Propiedades extra para los gráficos.
-+ **hyperref**: Permite añadir enlaces y referencias.
++ **hyperref**: Permite añadir enlaces y referencias *[dependiente]*.
 + **mhchem**:	Fórmulas químicas [versión 4].
 + **multicol**: Múltiples columnas.
 + **multirow**: Añade nuevas opciones a las tablas *[dependiente]*.
@@ -25,7 +28,7 @@ En las librerías independientes se cargan las librerías que, como bien dice su
 + **listings**: Permite añadir código fuente.
 + **sectsty**: Cambia el estilo de los títulos.
 + **setspace**: Cambia el espacio entre líneas.
-+ **subfig**: Permite agrupar imágenes.
++ **subcaption**: Permite agrupar imágenes.
 + **tikz**: Permite dibujar.
 + **ulem**: Permite cachar, subrayar, etc.
 + **url**: Permite añadir enlaces.
