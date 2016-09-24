@@ -21,6 +21,7 @@ En las librerías independientes se cargan las librerías que, como bien dice su
 + **graphicx**: Propiedades extra para los gráficos.
 + **hyperref**: Permite añadir enlaces y referencias *[dependiente]*.
 + **mhchem**:	Fórmulas químicas [versión 4].
++ **mathtools**: Permite utilizar notaciones matemáticas avanzadas.
 + **multicol**: Múltiples columnas.
 + **multirow**: Añade nuevas opciones a las tablas *[dependiente]*.
 + **lipsum**: Permite crear textos dummy.
