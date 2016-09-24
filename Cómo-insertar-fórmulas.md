@@ -16,8 +16,3 @@ Se pueden usar tanto la forma tradicional que ofrece LaTeX o puedes usar los com
     - **\underequal**<b>{</b>*a*<b>}</b><b>{</b>*b*<b>}</b>: Crea una llave bajo el elemento **a** con valor **b**.
     - **\topsqual**<b>{</b>*a*<b>}</b><b>{</b>*b*<b>}</b>: Crea una llave rectangular sobre el elemento **a** con valor **b**.
     - **\undersqual**<b>{</b>*a*<b>}</b><b>{</b>*b*<b>}</b>: Crea una llave rectangular bajo el elemento **a** con valor **b**.
-+ **Insertar títulos sin número, y títulos sin aparecer en el índice**: También pueden añadirse títulos sin que estos se numeren automáticamente, o títulos sin que estos aparezcan en el índice, para ello existen las siguientes funciones:
-  - **\newtitleanum**<b>{</b>*Título*<b>}</b>: Inserta un título sin número.
-  - **\newsubtitleanum**<b>{</b>*Título*<b>}</b>: Inserta un subtítulo sin número.
-  - **\newtitleanumnoi**<b>{</b>*Título*<b>}</b>: Inserta un título sin número sin que aparezca en el índice.
-  - **\newsubtitleanumnoi**<b>{</b>*Título*<b>}</b>: Inserta un subtítulo sin número sin que aparezca en el índice.
